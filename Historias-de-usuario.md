@@ -1,6 +1,4 @@
-## Historias de usuario: iteración 1
-
-| Id   | Nombre                                              | Resumen                                                                                                      |
-| ---- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
-| [HU01](#hu01)| Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |  José       |   Cesar     |
-| HU02 | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |
+| ID | Nombre | Resumen |
+| ------------- | ------------- | ------------- |
+| HU01 | Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
+| HU02 | Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
