@@ -1,4 +1,29 @@
+## Historias de usuario:
+
 | ID | Nombre | Resumen |
 | ------------- | ------------- | ------------- |
-| HU01 | Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
+| [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
 | HU02 | Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
+
+### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Consultar catálogo de libros e información detallada de un libro  | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
+| Criterios de aceptación | |
+| | Al ingresar a la aplicación web el usuario debe encontrar la sección de libros abierta donde se muestra un listado de todos los libros. Cada ítem (tarjeta) deberá mostrar la portada del libro, su nombre, el nombre del autor y su fecha de publicación. |
+| | En la parte inferior se deberá mostrar la cantidad total de libros que actualmente tiene el coleccionista. |
+| | Al momento de que el usuario haga clic en un libro se le llevará a otra página donde podrá ver el detalle del libro. Ahí podrá observar su nombre, imagen (portada), su isbn, descripción, fecha de publicación, el nombre de la editorial, el nombre del (los) autor(es) y adicionalmente existirá una sección donde se podrán observar las reseñas que se le han hecho al libro. Estas reseñas deberán contar con el nombre de quien hizo la reseña, el texto (opinión) y la fuente. |
+| | El detalle del libro deberá tener la funcionalidad de poder devolverse a la página donde se encuentra el catálogo completo de libros. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup catálogo de libros | |
+| Mockup detalle de un libro | |
+
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| | 
+|`Negociable`| |
+| `Valiosa`| |
+| `Estimable`:| |
+| `Pequeña`| |
+| "`Testeable`"| |
