@@ -16,7 +16,7 @@
 | | Al momento de que el usuario haga clic en un libro se le llevará a otra página donde podrá ver el detalle del libro. Ahí podrá observar su nombre, imagen (portada), su isbn, descripción, fecha de publicación, el nombre de la editorial, el nombre del (los) autor(es) y adicionalmente existirá una sección donde se podrán observar las reseñas que se le han hecho al libro. Estas reseñas deberán contar con el nombre de quien hizo la reseña, el texto (opinión) y la fuente. |
 | | El detalle del libro deberá tener la funcionalidad de poder devolverse a la página donde se encuentra el catálogo completo de libros. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
-| Mockup catálogo de libros | |
+| Mockup catálogo de libros | ![Consultar catálogo de libros](https://user-images.githubusercontent.com/51431125/150814278-126535ee-fd5e-42f5-a89b-2a860432e7d0.png) |
 | Mockup detalle de un libro | |
 
 |Criterio| Revisión|
