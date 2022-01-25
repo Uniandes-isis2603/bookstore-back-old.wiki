@@ -1,1 +1,1 @@
-Bienvenido a la wiki de la colección de libros.
+Bienvenido a la wiki de la librería *B O O K L Y*.
