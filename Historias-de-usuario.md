@@ -17,7 +17,7 @@
 | | El detalle del libro deberá tener la funcionalidad de poder devolverse a la página donde se encuentra el catálogo completo de libros. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
 | Mockup catálogo de libros | ![Consultar catálogo de libros (1)](https://user-images.githubusercontent.com/51431125/150852826-36eb6421-27c9-48e6-9314-c33da36e0b7d.png) |
-| Mockup detalle de un libro | |
+| Mockup detalle de un libro | ![Consultar catálogo de libros (2)](https://user-images.githubusercontent.com/51431125/151027169-827c7944-5ce0-4107-b8cc-dbf7e6725570.png) |
 
 |Criterio| Revisión|
 |---|---|
