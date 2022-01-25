@@ -3,7 +3,7 @@
 | ID | Nombre | Resumen |
 | ------------- | ------------- | ------------- |
 | [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
-| HU02 | Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
+| [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
 
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
 
@@ -21,9 +21,23 @@
 
 |Criterio| Revisión|
 |---|---|
-| `Independiente`| | 
-|`Negociable`| |
-| `Valiosa`| |
-| `Estimable`:| |
-| `Pequeña`| |
-| "`Testeable`"| |
+| `Independiente`| La HU es independiente se centra en el catálogo de libros y sus detalles, no se necesita tener implementada otra HU. | 
+|`Negociable`| En la HU se puede negociar el detalle de un libro. Qué tanto detalle es importante tener para cada libro, ¿se puede pensar en reducir algunos atributos como el ISBN?  |
+| `Valiosa`| La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los libros de la librería *B O O K L Y*. |
+| `Estimable`:| La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse. |
+| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de libros y comprobar su respectivo despliegue. |
+
+### <a id="hu02"></a>Detalle HU02 Consultar la lista de autores e información detallada de un autor
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Consultar catálogo de autores e información detallada de un autor | Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los que más me interesan y ampliar la información acerca de ellos |
+| Criterios de aceptación | |
+| | Cuando el usuario haga clic en la sección de *autores* deberá mostrarse la lista de autores a modo de "tarjetas" en donde se podrá visualizar el nombre del autor y fecha de nacimiento. Adicionalmente, deberá tener una imagen alusiva a una persona (puede ser genérica). |
+| | En la parte inferior debe existir un contador con la cantidad de autores que se están mostrando en el momento. |
+| | Al momento de que el usuario haga clic en un autor se le llevará a otra página donde podrá ver el detalle del autor. Ahí podrá observar su nombre, su imagen (genérica), su fecha de nacimiento, los premios que el autor ha recibido y las organizaciones que le han otorgado los premios. En la lista de premios cada uno deberá mostrar el nombre alusivo al premio, su descripción, la fecha  en la cual se le entregó al autor, el nombre de la organización que le entregó el premio y el tipo de organización (pública, privada o fundación). |
+| | El detalle del autor deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la lista completa de autores. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup lista de autores | |
+| Mockup detalle de un autor | |
