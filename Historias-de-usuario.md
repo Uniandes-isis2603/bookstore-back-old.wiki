@@ -39,5 +39,5 @@
 | | Al momento de que el usuario haga clic en un autor se le llevará a otra página donde podrá ver el detalle del autor. Ahí podrá observar su nombre, su imagen (genérica), su fecha de nacimiento, los premios que el autor ha recibido y las organizaciones que le han otorgado los premios. En la lista de premios cada uno deberá mostrar el nombre alusivo al premio, su descripción, la fecha  en la cual se le entregó al autor, el nombre de la organización que le entregó el premio y el tipo de organización (pública, privada o fundación). |
 | | El detalle del autor deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la lista completa de autores. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
-| Mockup lista de autores | |
+| Mockup lista de autores | ![Consultar catálogo de libros (3)](https://user-images.githubusercontent.com/51431125/151075213-518f149c-6295-48f4-9ce5-1ac82e2c00ca.png) |
 | Mockup detalle de un autor | |
