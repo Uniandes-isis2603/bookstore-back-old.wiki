@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- |
 | [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
 | [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
-| [HU03](#hu03)| Consultar la lista de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
+| [HU03](#hu03)| Consultar la tabla de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
 
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
 
