@@ -5,6 +5,8 @@
 | [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
 | [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
 | [HU03](#hu03)| Consultar la tabla de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
+| [HU04](#hu04)| Filtrar libros por nombre del libro y/o del autor | Como usuario quiero filtrar el catálogo de libros por nombre de libro y/o de autor para poder encontrar los libros de mi interés eficientemente |
+
 
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
 
@@ -60,9 +62,30 @@
 | Consultar tabla de editoriales e información detallada de una editorial | Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
 | Criterios de aceptación | |
 | | Cuando el usuario haga clic en la sección de *editoriales* deberá mostrarse la tabla de editoriales en donde se podrá visualizar el nombre de la editorial. |
-| | Al momento de que el usuario haga clic en una de las editoriales se le llevará a la página del detalle de esta. Allí se podrá observar el nombre de la editorial y una lista de los libros asociados a cada una. En la lista de libros, cada ítem deberá mostrar su nombre, nombre del autor y fecha de publicación. |
+| | Al momento de que el usuario haga clic en una de las editoriales se le llevará a la página del detalle de esta. Allí se podrá observar el nombre de la editorial y una lista de los libros asociados a cada una. En la lista de libros, cada ítem deberá mostrar su nombre, nombre del autor, fecha de publicación y la portada del libro. |
 | | El detalle de una editorial deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la tabla completa de editoriales. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
 | Mockup tabla de editoriales | ![Consultar catálogo de libros (5)](https://user-images.githubusercontent.com/51431125/151216268-cefdf972-c727-4de5-9e90-89a792485b5c.png) |
-| Mockup detalle de una editorial | |
+| Mockup detalle de una editorial | ![Consultar catálogo de libros (6)](https://user-images.githubusercontent.com/51431125/151233258-ebaeb4e4-8966-4a36-86e4-8861ab7334a0.png) |
+
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| La HU es independiente se centra en la lista de editoriales y sus detalles, no se necesita tener implementada otra HU. | 
+|`Negociable`| En la HU se puede negociar la cantidad de elementos e información que aparecen tanto en la tabla de editoriales como en su detalle. Siendo así posible agregar algo más de información y modificar la interfaz gráfica. |
+| `Valiosa`| La HU es muy importante ya que le aporta información relevante de las editoriales favoritas de los usuarios y así podrán descubrir los libros asociados a ellas. |
+| `Estimable`:| Tomando como base las anteriores HUs (HU01 y HU02) se puede desarrollar en un marco de tiempo menor o igual que la HU02 ya que sus lógicas e interfaces son similares. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
+| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de editoriales y comprobar su respectivo despliegue. |
+
+### <a id="hu04"></a>Filtrar libros por nombre del libro y/o del autor
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Filtrar libros por nombre del libro y/o del autor | Como usuario quiero filtrar el catálogo de libros por nombre de libro y/o de autor para poder encontrar los libros de mi interés eficientemente |
+| Criterios de aceptación | |
+| | Dentro de la sección de *libros* el usuario deberá encontrar en el lado izquierdo un panel que disponga de los distintos filtros (por nombre de libro y de autor) que serán aplicados al catálogo de los libros. |
+| | El filtro debe ser consistente cuando se emplee uno de los dos filtros o los dos al tiempo. |
+| | Las cajas de texto donde se ingresa el nombre del autor o del libro deben validar caracteres sin sentido para las búsquedas. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup filtro de libros por nombre de libro y/o autor | ![filtros1](https://user-images.githubusercontent.com/51431125/151236180-a22b39be-da29-481e-bdc1-ba56b3eba789.png) |
 
