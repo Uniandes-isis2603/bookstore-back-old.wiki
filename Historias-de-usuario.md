@@ -63,6 +63,6 @@
 | | Al momento de que el usuario haga clic en una de las editoriales se le llevará a la página del detalle de esta. Allí se podrá observar el nombre de la editorial y una lista de los libros asociados a cada una. En la lista de libros, cada ítem deberá mostrar su nombre, nombre del autor y fecha de publicación. |
 | | El detalle de una editorial deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la tabla completa de editoriales. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
-| Mockup tabla de editoriales | |
+| Mockup tabla de editoriales | ![Consultar catálogo de libros (5)](https://user-images.githubusercontent.com/51431125/151216268-cefdf972-c727-4de5-9e90-89a792485b5c.png) |
 | Mockup detalle de una editorial | |
 
