@@ -4,6 +4,7 @@
 | ------------- | ------------- | ------------- |
 | [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
 | [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
+| [HU03](#hu03)| Consultar la lista de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
 
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
 
@@ -41,3 +42,27 @@
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
 | Mockup lista de autores | ![Consultar catálogo de libros (3)](https://user-images.githubusercontent.com/51431125/151075213-518f149c-6295-48f4-9ce5-1ac82e2c00ca.png) |
 | Mockup detalle de un autor | ![Consultar catálogo de libros (4)](https://user-images.githubusercontent.com/51431125/151207725-508b3280-006d-4acd-aa02-f497d3bdd442.png) |
+
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| La HU es independiente se centra en la lista de autores y sus detalles, no se necesita tener implementada otra HU. | 
+|`Negociable`| En la HU se puede negociar la distribución de la interfaz gráfica, algunos elementos pueden ser ordenados de otra manera. Por otro lado, se pueden reducir la cantidad de información que se entrega en el detalle del autor. |
+| `Valiosa`| La HU es muy importante ya que le aporta información relevante de los autores favoritos de los usuarios y así podrán descubrir más libros de su interés. |
+| `Estimable`:| Tomando como base la anterior HU (HU01) se puede desarrollar en un marco de tiempo de la mitad de la anterior ya que sus lógicas e interfaces son similares. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
+| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de autores y comprobar su respectivo despliegue. |
+
+
+### <a id="hu03"></a>Detalle HU03 Consultar la tabla de editoriales e información detallada de una editorial
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Consultar tabla de editoriales e información detallada de una editorial | Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
+| Criterios de aceptación | |
+| | Cuando el usuario haga clic en la sección de *editoriales* deberá mostrarse la tabla de editoriales en donde se podrá visualizar el nombre de la editorial. |
+| | Al momento de que el usuario haga clic en una de las editoriales se le llevará a la página del detalle de esta. Allí se podrá observar el nombre de la editorial y una lista de los libros asociados a cada una. En la lista de libros, cada ítem deberá mostrar su nombre, nombre del autor y fecha de publicación. |
+| | El detalle de una editorial deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la tabla completa de editoriales. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup tabla de editoriales | |
+| Mockup detalle de una editorial | |
+
