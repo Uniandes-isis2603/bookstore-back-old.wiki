@@ -40,4 +40,4 @@
 | | El detalle del autor deberá tener la funcionalidad de poder devolverse a la página donde se encuentra la lista completa de autores. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
 | Mockup lista de autores | ![Consultar catálogo de libros (3)](https://user-images.githubusercontent.com/51431125/151075213-518f149c-6295-48f4-9ce5-1ac82e2c00ca.png) |
-| Mockup detalle de un autor | |
+| Mockup detalle de un autor | ![Consultar catálogo de libros (4)](https://user-images.githubusercontent.com/51431125/151207725-508b3280-006d-4acd-aa02-f497d3bdd442.png) |
