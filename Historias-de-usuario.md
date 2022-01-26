@@ -6,6 +6,8 @@
 | [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
 | [HU03](#hu03)| Consultar la tabla de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
 | [HU04](#hu04)| Filtrar libros por nombre del libro y/o del autor | Como usuario quiero filtrar el catálogo de libros por nombre de libro y/o de autor para poder encontrar los libros de mi interés eficientemente |
+| [HU05](#hu05)| Filtrar libros por fecha de publicación | Como usuario quiero filtrar el catálogo de libros por fecha de publicación para poder encontrar los libros más o menos recientes |
+| [HU06](#hu06)| Filtrar los autores más premiados | Como usuario quiero filtrar la lista de autores por cantidad de premios para poder encontrar los autores más premiados |
 
 
 ### <a id="hu01"></a>Detalle HU01 Consultar catálogo de libros e información detallada de un libro
@@ -77,7 +79,7 @@
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
 | "`Testeable`"| La HU se puede probar fácilmente a partir de datos de editoriales y comprobar su respectivo despliegue. |
 
-### <a id="hu04"></a>Filtrar libros por nombre del libro y/o del autor
+### <a id="hu04"></a>Detalle HU04 Filtrar libros por nombre del libro y/o del autor
 
 | Elemento | Descripción |
 | ------------- | ------------- |
@@ -86,6 +88,58 @@
 | | Dentro de la sección de *libros* el usuario deberá encontrar en el lado izquierdo un panel que disponga de los distintos filtros (por nombre de libro y de autor) que serán aplicados al catálogo de los libros. |
 | | El filtro debe ser consistente cuando se emplee uno de los dos filtros o los dos al tiempo. |
 | | Las cajas de texto donde se ingresa el nombre del autor o del libro deben validar caracteres sin sentido para las búsquedas. |
+| | El catálogo debe actualizarse casi de inmediato después de aplicar los filtros. |
 | | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
 | Mockup filtro de libros por nombre de libro y/o autor | ![filtros1](https://user-images.githubusercontent.com/51431125/151236180-a22b39be-da29-481e-bdc1-ba56b3eba789.png) |
 
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| La HU requiere del catálogo de libros (HU01) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
+|`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
+| `Valiosa`| La HU es importante ya que permite encontrar los libros de una manera mucho más efectiva para los usuarios, mejorando significativamente su experiencia. |
+| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar los filtros. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
+| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar los filtros con sus resultados. |
+
+### <a id="hu05"></a>Detalle HU05 Filtrar libros por fecha de publicación
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Filtrar libros por fecha de publicación | Como usuario quiero filtrar el catálogo de libros por fecha de publicación para poder encontrar los libros más o menos recientes |
+| Criterios de aceptación | |
+| | Dentro de la sección de *libros* el usuario deberá encontrar en el lado izquierdo un panel que disponga del filtro por fecha de publicación que será aplicado al catálogo de los libros. |
+| | El filtro debe ser consistente cuando se emplee únicamente él o cuando se empleen los otros anteriormente nombrados. |
+| | El usuario puede marcar más de una checkbox al tiempo por tanto, aparecerán libros con distintos rangos de fechas de publicación. |
+| | El catálogo debe actualizarse casi de inmediato después de aplicar el filtro. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup filtro de libros por fecha de publicación | ![filtros2](https://user-images.githubusercontent.com/51431125/151241265-63d5afb4-603c-49be-94cb-2598414bb8c9.png) |
+
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| La HU requiere del catálogo de libros (HU01) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
+|`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
+| `Valiosa`| La HU es importante ya que permite encontrar los libros según una fecha de publicación que le interese al usuario, por tanto, se mejora su experiencia dentro de la aplicación. |
+| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
+| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
+
+### <a id="hu06"></a>Detalle HU06 Filtrar los autores más premiados
+
+| Elemento | Descripción |
+| ------------- | ------------- |
+| Filtrar los autores más premiados | Como usuario quiero filtrar la lista de autores por cantidad de premios para poder encontrar los autores más premiados |
+| Criterios de aceptación | |
+| | Dentro de la sección de *autores* el usuario deberá encontrar en el lado izquierdo un panel que disponga del filtro por cantidad recibida de premios que será aplicado a la lista de autores. |
+| | El usuario puede marcar más de una checkbox al tiempo por tanto, aparecerán autores con distinta cantidad de premios. |
+| | La lista de autores debe actualizarse casi de inmediato después de aplicar el filtro. |
+| | La interfaz gráfica de la página debe adaptarse al tamaño de la pantalla del dispositivo. |
+| Mockup filtro de autores por cantidad de premios recibidos | ![filtros3](https://user-images.githubusercontent.com/51431125/151242769-f7ad9e9b-ae19-4ab3-91d6-1064f3713c9d.png) |
+
+|Criterio| Revisión|
+|---|---|
+| `Independiente`| La HU requiere de la lista de autores (HU02) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
+|`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
+| `Valiosa`| La HU es importante ya que permite encontrar los autores más premiados, así luego podrá buscar los libros de este autor y poder encontrar una mejor literatura. |
+| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
+| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
