@@ -5,7 +5,7 @@
 | [HU01](#hu01)| Consultar catálogo de libros e información detallada de un libro | Como usuario quiero navegar el catálogo de libros y ver el detalle de un libro para observar los que más me interesan y ampliar la información de ellos |
 | [HU02](#hu02)| Consultar la lista de autores e información detallada de un autor| Como usuario quiero navegar la lista de autores y ver el detalle de un autor para observar los autores de mi interés y ampliar información acerca de ellos |
 | [HU03](#hu03)| Consultar la tabla de editoriales e información detallada de una editorial| Como usuario quiero navegar la tabla de editoriales y ver el detalle de una editorial para observar las de mi interés y ampliar información acerca de ellas |
-| [HU04](#hu04)| Filtrar libros por nombre del libro y/o del autor | Como usuario quiero filtrar el catálogo de libros por nombre de libro y/o de autor para poder encontrar los libros de mi interés eficientemente |
+| [HU04](#hu04)| Filtrar libros por nombre del libro o por el nombre del autor | Como usuario quiero filtrar el catálogo de libros por el nombre del libro o el nombre del autor para poder encontrar los libros de mi interés eficientemente |
 | [HU05](#hu05)| Filtrar libros por fecha de publicación | Como usuario quiero filtrar el catálogo de libros por fecha de publicación para poder encontrar los libros más o menos recientes |
 | [HU06](#hu06)| Filtrar los autores más premiados | Como usuario quiero filtrar la lista de autores por cantidad de premios para poder encontrar los autores más premiados |
 
@@ -29,9 +29,9 @@
 | `Independiente`| La HU es independiente se centra en el catálogo de libros y sus detalles, no se necesita tener implementada otra HU. | 
 |`Negociable`| En la HU se puede negociar el detalle de un libro. Qué tanto detalle es importante tener para cada libro, ¿se puede pensar en reducir algunos atributos como el ISBN?  |
 | `Valiosa`| La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los libros de la librería *B O O K L Y*. |
-| `Estimable`:| La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana. |
+| `Estimable`| La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse. |
-| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de libros y comprobar su respectivo despliegue. |
+| `Testeable`| La HU se puede probar fácilmente a partir de datos de libros y comprobar su respectivo despliegue. |
 
 ### <a id="hu02"></a>Detalle HU02 Consultar la lista de autores e información detallada de un autor
 
@@ -52,9 +52,9 @@
 | `Independiente`| La HU es independiente se centra en la lista de autores y sus detalles, no se necesita tener implementada otra HU. | 
 |`Negociable`| En la HU se puede negociar la distribución de la interfaz gráfica, algunos elementos pueden ser ordenados de otra manera. Por otro lado, se pueden reducir la cantidad de información que se entrega en el detalle del autor. |
 | `Valiosa`| La HU es muy importante ya que le aporta información relevante de los autores favoritos de los usuarios y así podrán descubrir más libros de su interés. |
-| `Estimable`:| Tomando como base la anterior HU (HU01) se puede desarrollar en un marco de tiempo de la mitad de la anterior ya que sus lógicas e interfaces son similares. |
+| `Estimable`| Tomando como base la anterior HU (HU01) se puede desarrollar en un marco de tiempo de la mitad de la anterior ya que sus lógicas e interfaces son similares. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
-| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de autores y comprobar su respectivo despliegue. |
+| `Testeable`| La HU se puede probar fácilmente a partir de datos de autores y comprobar su respectivo despliegue. |
 
 
 ### <a id="hu03"></a>Detalle HU03 Consultar la tabla de editoriales e información detallada de una editorial
@@ -75,9 +75,9 @@
 | `Independiente`| La HU es independiente se centra en la lista de editoriales y sus detalles, no se necesita tener implementada otra HU. | 
 |`Negociable`| En la HU se puede negociar la cantidad de elementos e información que aparecen tanto en la tabla de editoriales como en su detalle. Siendo así posible agregar algo más de información y modificar la interfaz gráfica. |
 | `Valiosa`| La HU es muy importante ya que le aporta información relevante de las editoriales favoritas de los usuarios y así podrán descubrir los libros asociados a ellas. |
-| `Estimable`:| Tomando como base las anteriores HUs (HU01 y HU02) se puede desarrollar en un marco de tiempo menor o igual que la HU02 ya que sus lógicas e interfaces son similares. |
+| `Estimable`| Tomando como base las anteriores HUs (HU01 y HU02) se puede desarrollar en un marco de tiempo menor o igual que la HU02 ya que sus lógicas e interfaces son similares. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
-| "`Testeable`"| La HU se puede probar fácilmente a partir de datos de editoriales y comprobar su respectivo despliegue. |
+| `Testeable`| La HU se puede probar fácilmente a partir de datos de editoriales y comprobar su respectivo despliegue. |
 
 ### <a id="hu04"></a>Detalle HU04 Filtrar libros por nombre del libro y/o del autor
 
@@ -97,9 +97,9 @@
 | `Independiente`| La HU requiere del catálogo de libros (HU01) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
 |`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
 | `Valiosa`| La HU es importante ya que permite encontrar los libros de una manera mucho más efectiva para los usuarios, mejorando significativamente su experiencia. |
-| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar los filtros. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Estimable`| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar los filtros. Por tanto, se podría estimar para un marco de tiempo de un día. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
-| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar los filtros con sus resultados. |
+| `Testeable`| La HU puede ser fácilmente probada al momento de validar y verificar los filtros con sus resultados. |
 
 ### <a id="hu05"></a>Detalle HU05 Filtrar libros por fecha de publicación
 
@@ -119,9 +119,9 @@
 | `Independiente`| La HU requiere del catálogo de libros (HU01) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
 |`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
 | `Valiosa`| La HU es importante ya que permite encontrar los libros según una fecha de publicación que le interese al usuario, por tanto, se mejora su experiencia dentro de la aplicación. |
-| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Estimable`| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
-| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
+| `Testeable`| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
 
 ### <a id="hu06"></a>Detalle HU06 Filtrar los autores más premiados
 
@@ -140,6 +140,6 @@
 | `Independiente`| La HU requiere de la lista de autores (HU02) para su correcto funcionamiento, sin embargo, no presenta un alto nivel de acoplamiento. Por tanto, no es un problema. | 
 |`Negociable`| En la HU se puede negociar la cantidad de filtros que se incluyen o si se remueven otros que no sean de utilidad para los usuarios finales. |
 | `Valiosa`| La HU es importante ya que permite encontrar los autores más premiados, así luego podrá buscar los libros de este autor y poder encontrar una mejor literatura. |
-| `Estimable`:| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
+| `Estimable`| La HU no dispone de mucha complejidad respecto a la parte gráfica, se enfoca más en la lógica para realizar el filtro. Por tanto, se podría estimar para un marco de tiempo de un día. |
 | `Pequeña`| La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. |
-| "`Testeable`"| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
+| `Testeable`| La HU puede ser fácilmente probada al momento de validar y verificar el filtro con sus resultados. |
