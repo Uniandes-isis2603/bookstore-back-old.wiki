@@ -1,1 +1,0 @@
-Bienvenido a la wiki de la librería *B O O K L Y*.
