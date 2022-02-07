@@ -5,3 +5,5 @@ En esta wiki encontrará la siguiente información:
 [Enunciado del ejemplo](Enunciado)
 
 [Historias de usuario](Historias-de-usuario)
+
+[Modelo Conceptual](modelo-conceptual)
