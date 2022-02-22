@@ -6,4 +6,4 @@ En esta wiki encontrará la siguiente información:
 
 [Historias de usuario](Historias-de-usuario)
 
-[Modelo Conceptual](modelo-conceptual)
+[Modelo conceptual](modelo-conceptual)
